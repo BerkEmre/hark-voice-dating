@@ -11,13 +11,15 @@
     "preview": {
       "distribution": "internal",
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://psyko.nichure.com"
+        "EXPO_PUBLIC_API_URL": "https://psyko.nichure.com",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "850885728503-bm2tsgpslab6tknk3c6hchomim27iuic.apps.googleusercontent.com"
       }
     },
     "production": {
       "autoIncrement": true,
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://psyko.nichure.com"
+        "EXPO_PUBLIC_API_URL": "https://psyko.nichure.com",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "850885728503-bm2tsgpslab6tknk3c6hchomim27iuic.apps.googleusercontent.com"
       }
     }
   },
