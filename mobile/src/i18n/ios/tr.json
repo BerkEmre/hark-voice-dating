@@ -1,0 +1,4 @@
+{
+  "NSCameraUsageDescription": "Hark sesli görüşme altyapısı için kamera donanım erişim tanımına ihtiyaç duyar; görüşmeler yalnızca sesli olarak gerçekleşir.",
+  "NSMicrophoneUsageDescription": "Hark sesli sohbet odalarında konuşabilmeniz için mikrofon erişimine ihtiyaç duyar."
+}

@@ -1,0 +1,4 @@
+{
+  "NSCameraUsageDescription": "Hark requiere el permiso de cámara para su motor de llamadas de voz WebRTC; todas las llamadas son solo de audio.",
+  "NSMicrophoneUsageDescription": "Hark necesita acceso al micrófono para que puedas hablar en las salas de chat de voz."
+}
