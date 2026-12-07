@@ -1,0 +1,84 @@
+services:
+  hark-redis:
+    image: redis:7-alpine
+    container_name: hark-redis
+    restart: unless-stopped
+    volumes:
+      - hark_redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    networks:
+      - hark-net
+
+  hark-postgres:
+    image: postgres:16-alpine
+    container_name: hark-postgres
+    restart: unless-stopped
+    environment:
+      - POSTGRES_DB=${POSTGRES_DB:-hark}
+      - POSTGRES_USER=${POSTGRES_USER:-hark}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-hark_dev_password}
+    volumes:
+      - hark_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-hark} -d ${POSTGRES_DB:-hark}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    networks:
+      - hark-net
+
+  hark-api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: hark-api
+    restart: unless-stopped
+    depends_on:
+      hark-redis:
+        condition: service_healthy
+      hark-postgres:
+        condition: service_healthy
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ASPNETCORE_HTTP_PORTS=8080
+      - Redis__ConnectionString=hark-redis:6379
+      - ConnectionStrings__DefaultConnection=Host=hark-postgres;Port=5432;Database=${POSTGRES_DB:-hark};Username=${POSTGRES_USER:-hark};Password=${POSTGRES_PASSWORD:-hark_dev_password}
+      - FIREBASE_CREDENTIALS_PATH=${FIREBASE_CREDENTIALS_PATH:-/app/secrets/firebase-service-account.json}
+      - LiveKit__Url=${LIVEKIT_URL}
+      - LiveKit__ApiKey=${LIVEKIT_API_KEY}
+      - LiveKit__ApiSecret=${LIVEKIT_API_SECRET}
+      - MatchSettings__TurnDurationSeconds=${TURN_DURATION_SECONDS:-300}
+      - Apns__TeamId=${APNS_TEAM_ID:-AW8ADJDWZD}
+      - Apns__KeyId=${APNS_KEY_ID:-5R59MSNHT8}
+      - Apns__BundleId=${APNS_BUNDLE_ID:-com.pysko.app}
+      - Apns__PrivateKeyPath=/app/secrets/AuthKey_5R59MSNHT8.p8
+      - Apns__UseSandbox=${APNS_USE_SANDBOX:-false}
+      - Smtp__Host=${SMTP_HOST:-}
+      - Smtp__Port=${SMTP_PORT:-587}
+      - Smtp__UseSsl=${SMTP_USE_SSL:-true}
+      - Smtp__Username=${SMTP_USERNAME:-}
+      - Smtp__Password=${SMTP_PASSWORD:-}
+      - Smtp__FromEmail=${SMTP_FROM_EMAIL:-}
+      - Smtp__SupportEmail=${SUPPORT_EMAIL:-berkemrealtan@gmail.com}
+    volumes:
+      - ./backend/firebase-service-account.json:/app/secrets/firebase-service-account.json:ro
+      - ./backend/AuthKey_5R59MSNHT8.p8:/app/secrets/AuthKey_5R59MSNHT8.p8:ro
+    ports:
+      - "127.0.0.1:5080:8080"
+    networks:
+      - hark-net
+
+volumes:
+  hark_redis_data:
+  hark_pgdata:
+
+networks:
+  hark-net:
+    name: hark-net
+    driver: bridge

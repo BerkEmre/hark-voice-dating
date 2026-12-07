@@ -1,0 +1,226 @@
+{
+  "auth": {
+    "subtitle": "Conexiones reales basadas en la voz.",
+    "signInTab": "Iniciar Sesión",
+    "signUpTab": "Registrarse",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "tu@correo.com",
+    "passwordLabel": "Contraseña",
+    "passwordPlaceholder": "••••••••",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "signInButton": "Iniciar Sesión",
+    "signUpButton": "Crear Cuenta",
+    "orDivider": "o",
+    "continueWithApple": "Continuar con Apple",
+    "continueWithGoogle": "Continuar con Google",
+    "signInWithEmail": "Iniciar sesión con Correo",
+    "resetSent": "Se envió el correo de restablecimiento. Revisa tu bandeja.",
+    "enterEmailForReset": "Ingresa primero tu correo electrónico para restablecer la contraseña.",
+    "missingFields": "Por favor ingresa tu correo y contraseña.",
+    "googleNotConfigured": "El Web Client ID de Google Sign-In no está configurado.",
+    "appleUnavailable": "Iniciar sesión con Apple solo está disponible en dispositivos iOS."
+  },
+  "profile": {
+    "setupLabel": "Configuración",
+    "stepBadge": "Paso 2 / 2",
+    "editingBadge": "Editando",
+    "completeTitle": "Dinos a quién te gustaría escuchar",
+    "editTitle": "Editar Perfil",
+    "subtitle": "Cuéntanos un poco sobre ti para encontrar las mejores conexiones de voz.",
+    "backToLobby": "Volver",
+    "nicknameLabel": "Apodo",
+    "nicknamePlaceholder": "Ej: ViajeroNocturno",
+    "birthDateLabel": "Fecha de Nacimiento (DD / MM / AAAA)",
+    "dayPlaceholder": "DD",
+    "monthPlaceholder": "MM",
+    "yearPlaceholder": "AAAA",
+    "agePreview": "Edad: {{age}}",
+    "genderLabel": "Mi Género",
+    "genderFemale": "Mujer",
+    "genderMale": "Hombre",
+    "genderNonBinary": "No binario",
+    "interestedInLabel": "Me Interesa",
+    "interestedFemale": "Mujeres",
+    "interestedMale": "Hombres",
+    "interestedEveryone": "Todos",
+    "ageRangeLabel": "Rango de Edad Preferido",
+    "minAgeLabel": "Edad Mín",
+    "maxAgeLabel": "Edad Máx",
+    "bioLabel": "Biografía Corta (Opcional)",
+    "bioPlaceholder": "Cuenta algo breve sobre ti...",
+    "interestsLabel": "Intereses",
+    "matchLanguageLabel": "Idioma de Emparejamiento",
+    "langTurkish": "Turco",
+    "langEnglish": "Inglés",
+    "langSpanish": "Español",
+    "langAny": "Cualquiera",
+    "saveButton": "Guardar Perfil",
+    "saveAndEnter": "Guardar y Entrar al Lobby",
+    "deleteAccount": {
+      "sectionTitle": "Zona de Peligro",
+      "sectionHint": "Eliminar tu cuenta borra permanentemente tu perfil, bloqueos y datos de usuario.",
+      "button": "Eliminar Cuenta",
+      "modalTitle": "¿Seguro que quieres eliminar tu cuenta?",
+      "modalBody": "Esta acción no se puede deshacer. Todos tus datos se eliminarán permanentemente. Escribe \"{{keyword}}\" abajo para confirmar:",
+      "confirmKeyword": "ELIMINAR",
+      "confirmButton": "Eliminar Permanentemente"
+    },
+    "errors": {
+      "nicknameRequired": "Por favor ingresa un apodo.",
+      "invalidBirthDate": "Por favor ingresa una fecha válida (DD/MM/AAAA).",
+      "under18": "Debes tener al menos 18 años para usar Hark.",
+      "invalidAgeRange": "El rango de edad debe estar entre 18 y 99 con mín <= máx."
+    }
+  },
+  "lobby": {
+    "signOut": "Cerrar Sesión",
+    "editProfile": "Editar Perfil",
+    "serverOnline": "Servidor Activo",
+    "serverOffline": "Servidor Desconectado",
+    "tagline": "Escucha sin interrumpir, habla cuando sea tu turno.",
+    "nicknameLabel": "Tu Apodo",
+    "nicknamePlaceholder": "Ej: ViajeroNocturno",
+    "interestsLabel": "Tus Intereses",
+    "findMatch": "Buscar Emparejamiento",
+    "browseWaiting": "Ver Lista de Espera",
+    "agesShort": "Edades {{min}}–{{max}}"
+  },
+  "interests": {
+    "Teknoloji": "Tecnología",
+    "Müzik": "Música",
+    "Felsefe": "Filosofía",
+    "Sinema": "Cine",
+    "Psikoloji": "Psicología",
+    "Oyun": "Videojuegos",
+    "Seyahat": "Viajes"
+  },
+  "searching": {
+    "title": "Buscando emparejamiento...",
+    "subtitle": "Conectándote a una sala de voz tranquila 1 a 1",
+    "interests": "Tus intereses: {{list}}",
+    "general": "General",
+    "cancel": "Cancelar",
+    "backgroundHint": "Puedes minimizar la app — tu teléfono sonará cuando encontremos una coincidencia.",
+    "tabRandom": "Emparejamiento Aleatorio",
+    "tabWaiting": "En Espera"
+  },
+  "waitingList": {
+    "emptyTitle": "Aún no hay nadie esperando",
+    "emptySubtitle": "Las personas compatibles en espera aparecerán aquí en tiempo real. También puedes esperar en Emparejamiento Aleatorio.",
+    "startCall": "Iniciar Charla 🎙️",
+    "inviteSent": "Invitación enviada, esperando respuesta...",
+    "inviteDeclined": "La invitación fue rechazada o expiró.",
+    "userUnavailable": "El usuario no está disponible ahora.",
+    "sharedCount": "{{count}} en común"
+  },
+  "directInvite": {
+    "title": "Invitación de Voz",
+    "subtitle": "{{name}} quiere hablar contigo ahora mismo",
+    "sharedLabel": "Intereses en Común",
+    "accept": "Aceptar 🎙️",
+    "decline": "Rechazar"
+  },
+  "incomingMatch": {
+    "title": "¡Coincidencia encontrada!",
+    "subtitle": "{{name}} quiere hablar contigo",
+    "accept": "Contestar",
+    "decline": "Rechazar",
+    "waitingTitle": "Esperando a {{name}}...",
+    "waitingSubtitle": "Su teléfono está sonando ahora"
+  },
+  "room": {
+    "turn": "TURNO {{current}} / {{total}}",
+    "leave": "Salir",
+    "matchedWith": "Conectado con",
+    "secondsShort": "s",
+    "listeningToYou": "Escuchándote",
+    "speakingNow": "Hablando ahora",
+    "yourTurn": "TU TURNO DE HABLAR",
+    "liveMic": "MICRÓFONO EN VIVO",
+    "listenerMode": "MODO ESCUCHA — MIC SILENCIADO",
+    "icebreakerTitle": "Tema Rompehielos",
+    "icebreakerNext": "Cambiar",
+    "passTurn": "Pasar Turno",
+    "opponentTurn": "Turno de {{name}}",
+    "listenerGuidance": "Escucha sin interrumpir. Tu micrófono se activará automáticamente cuando {{name}} pase el turno.",
+    "listeningTo": "Escuchando a {{name}}...",
+    "reactionSent": "Enviado: {{emoji}}"
+  },
+  "voting": {
+    "title": "¿Te gustaría seguir conversando?",
+    "subtitle": "Si ambos aceptan, se abrirá el chat escrito con {{opponent}}.",
+    "waiting": "Tu decisión fue enviada, esperando a la otra persona...",
+    "yes": "Sí, Continuar ❤️",
+    "no": "No, Terminar 👋"
+  },
+  "chat": {
+    "celebrate": "¡Emparejamiento Completado! 🎉",
+    "endChat": "Finalizar Chat",
+    "empty": "¡Fue una gran charla de voz! Envía el primer mensaje para continuar.",
+    "inputPlaceholder": "Escribe un mensaje...",
+    "me": "Yo"
+  },
+  "errors": {
+    "audioConnectionWithReason": "Error de conexión de audio: {{message}}",
+    "audioConnectionFailed": "No se pudo iniciar la conexión de audio.",
+    "serverConnectionFailed": "No se pudo conectar al servidor ({{url}}): {{error}}",
+    "enterNickname": "Por favor ingresa un apodo.",
+    "joinQueueFailed": "No se pudo unir a la cola."
+  },
+  "sessionEnd": {
+    "completed": "¡Se acabó el tiempo, conversación completada!",
+    "declined": "No hubo coincidencia.",
+    "voteTimeout": "Se acabó el tiempo para decidir.",
+    "opponentLeft": "La otra persona salió de la llamada.",
+    "left": "Saliste de la llamada.",
+    "default": "Sesión finalizada ({{reason}})."
+  },
+  "icebreakers": {
+    "prompts": [
+      "Si pudieras cambiar solo una cosa ahora mismo, ¿qué cambiarías?",
+      "¿Cuándo fue la última vez que te reíste a carcajadas?",
+      "¿Qué película o libro te ha inspirado más en la vida?",
+      "Si pudieras despertar mañana en una ciudad completamente distinta, ¿cuál sería?",
+      "¿Cuál es el recuerdo más claro que tienes de tu infancia?",
+      "Si tuvieras un superpoder, ¿cuál elegirías y qué harías primero?",
+      "¿Qué es lo que más te ha emocionado últimamente?",
+      "¿Cuál sería el mejor consejo de vida que le darías a alguien desconocido?",
+      "Si resumieras tu gusto musical en una sola canción, ¿cuál elegirías?",
+      "¿Qué crees que hace que una buena charla sea inolvidable?",
+      "Si pudieras cambiar de lugar por un día con alguien de la historia, ¿a quién elegirías?",
+      "¿Hay alguna habilidad que aprendiste por tu cuenta de la que te sientas orgulloso?",
+      "¿Cómo sería tu día ideal de fin de semana dedicado totalmente a ti?",
+      "¿Qué es lo primero que sueles notar en las personas?",
+      "¿Tienes alguna meta que quieras cumplir sí o sí en el próximo año?"
+    ]
+  },
+  "legal": {
+    "loginNoticePrefix": "Al continuar, aceptas nuestros:",
+    "terms": "Términos de Uso",
+    "privacy": "Política de Privacidad"
+  },
+  "moderation": {
+    "openButton": "Reportar / Bloquear",
+    "title": "Reportar a {{name}}",
+    "subtitle": "Tu seguridad es importante. Los reportes se envían a nuestro soporte y nunca volverás a coincidir con usuarios bloqueados.",
+    "reasons": {
+      "harassment": "Acoso",
+      "inappropriate": "Conducta Inapropiada",
+      "hateSpeech": "Discurso de Odio",
+      "spam": "Spam / Publicidad",
+      "underage": "Sospecha de Menor de Edad",
+      "other": "Otro"
+    },
+    "detailsPlaceholder": "Describe brevemente lo ocurrido (opcional)...",
+    "alsoBlock": "Bloquear también a este usuario",
+    "submitReport": "Enviar Reporte",
+    "blockOnly": "Solo Bloquear",
+    "postMatchPrompt": "¿Tuviste algún problema en tu última llamada ({{name}})?",
+    "dismiss": "Cerrar",
+    "reportedSuccess": "Tu reporte fue enviado a nuestro equipo de soporte. Gracias.",
+    "blockedSuccess": "Usuario bloqueado. No volverán a coincidir.",
+    "errors": {
+      "missingTarget": "Falta la información del usuario."
+    }
+  }
+}

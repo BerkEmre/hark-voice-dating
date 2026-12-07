@@ -1,0 +1,226 @@
+{
+  "auth": {
+    "subtitle": "Sese dayalı eşleşme, gerçek bağlantılar.",
+    "signInTab": "Giriş Yap",
+    "signUpTab": "Kayıt Ol",
+    "emailLabel": "E-posta",
+    "emailPlaceholder": "ornek@eposta.com",
+    "passwordLabel": "Şifre",
+    "passwordPlaceholder": "••••••••",
+    "forgotPassword": "Şifremi unuttum",
+    "signInButton": "Giriş Yap",
+    "signUpButton": "Hesap Oluştur",
+    "orDivider": "veya",
+    "continueWithApple": "Apple ile Devam Et",
+    "continueWithGoogle": "Google ile Devam Et",
+    "signInWithEmail": "E-posta ile Giriş Yap",
+    "resetSent": "Şifre sıfırlama bağlantısı e-posta adresine gönderildi.",
+    "enterEmailForReset": "Şifreni sıfırlamak için önce e-posta adresini gir.",
+    "missingFields": "Lütfen e-posta ve şifre alanlarını doldur.",
+    "googleNotConfigured": "Google Giriş için Web Client ID yapılandırılmamış.",
+    "appleUnavailable": "Apple ile Giriş yalnızca iOS cihazlarda kullanılabilir."
+  },
+  "profile": {
+    "setupLabel": "Profil Kurulumu",
+    "stepBadge": "Adım 2 / 2",
+    "editingBadge": "Düzenleme",
+    "completeTitle": "Kimi duymak istediğini seç",
+    "editTitle": "Profilini Düzenle",
+    "subtitle": "Sana en uygun sesli eşleşmeleri bulabilmemiz için birkaç bilgiye ihtiyacımız var.",
+    "backToLobby": "Geri Dön",
+    "nicknameLabel": "Takma Ad",
+    "nicknamePlaceholder": "Örn: GeceYolcusu",
+    "birthDateLabel": "Doğum Tarihi (GG / AA / YYYY)",
+    "dayPlaceholder": "GG",
+    "monthPlaceholder": "AA",
+    "yearPlaceholder": "YYYY",
+    "agePreview": "Yaş: {{age}}",
+    "genderLabel": "Cinsiyetin",
+    "genderFemale": "Kadın",
+    "genderMale": "Erkek",
+    "genderNonBinary": "Non-binary",
+    "interestedInLabel": "Kiminle Eşleşmek İstersin?",
+    "interestedFemale": "Kadınlar",
+    "interestedMale": "Erkekler",
+    "interestedEveryone": "Herkes",
+    "ageRangeLabel": "Tercih Edilen Yaş Aralığı",
+    "minAgeLabel": "Min Yaş",
+    "maxAgeLabel": "Maks Yaş",
+    "bioLabel": "Kısa Biyografi (İsteğe Bağlı)",
+    "bioPlaceholder": "Kendinden kısaca bahset...",
+    "interestsLabel": "İlgi Alanların",
+    "matchLanguageLabel": "Eşleşme Dili Tercihi",
+    "langTurkish": "Türkçe",
+    "langEnglish": "İngilizce",
+    "langSpanish": "İspanyolca",
+    "langAny": "Fark Etmez",
+    "saveButton": "Profili Kaydet",
+    "saveAndEnter": "Kaydet ve Lobiye Gir",
+    "deleteAccount": {
+      "sectionTitle": "Tehlikeli Alan",
+      "sectionHint": "Hesabını sildiğinde profilin, engellemelerin ve oturum verilerin kalıcı olarak kaldırılır.",
+      "button": "Hesabımı Sil",
+      "modalTitle": "Hesabını silmek istediğine emin misin?",
+      "modalBody": "Bu işlem geri alınamaz. Tüm verilerin kalıcı olarak silinecektir. Onaylamak için aşağıya \"{{keyword}}\" yaz:",
+      "confirmKeyword": "SİL",
+      "confirmButton": "Kalıcı Olarak Sil"
+    },
+    "errors": {
+      "nicknameRequired": "Lütfen bir takma ad gir.",
+      "invalidBirthDate": "Lütfen geçerli bir doğum tarihi gir (GG/AA/YYYY).",
+      "under18": "Hark'ı kullanabilmek için en az 18 yaşında olmalısın.",
+      "invalidAgeRange": "Yaş aralığı 18 ile 99 arasında olmalı ve min <= maks olmalı."
+    }
+  },
+  "lobby": {
+    "signOut": "Çıkış Yap",
+    "editProfile": "Profili Düzenle",
+    "serverOnline": "Sunucu Aktif",
+    "serverOffline": "Sunucu Çevrimdışı",
+    "tagline": "Sözünü kesmeden dinle, sıran gelince anlat.",
+    "nicknameLabel": "Takma Adın",
+    "nicknamePlaceholder": "Örn: GeceYolcusu",
+    "interestsLabel": "İlgi Alanların",
+    "findMatch": "Eşleşme Ara",
+    "browseWaiting": "Bekleyenleri Gör",
+    "agesShort": "Yaş {{min}}–{{max}}"
+  },
+  "interests": {
+    "Teknoloji": "Teknoloji",
+    "Müzik": "Müzik",
+    "Felsefe": "Felsefe",
+    "Sinema": "Sinema",
+    "Psikoloji": "Psikoloji",
+    "Oyun": "Oyun",
+    "Seyahat": "Seyahat"
+  },
+  "searching": {
+    "title": "Eşleşme aranıyor...",
+    "subtitle": "Sessiz bir 1'e 1 ses odasına bağlanıyorsun",
+    "interests": "İlgi alanların: {{list}}",
+    "general": "Genel",
+    "cancel": "Vazgeç",
+    "backgroundHint": "Uygulamayı arka plana alabilirsin — eşleşme bulununca telefonun çalacak.",
+    "tabRandom": "Rastgele Eşleş",
+    "tabWaiting": "Bekleyenler"
+  },
+  "waitingList": {
+    "emptyTitle": "Şu an bekleyen kimse yok",
+    "emptySubtitle": "Sıradaki uyumlu kişiler burada anlık olarak görünecek. İstersen Rastgele Eşleş sekmesinde bekleyebilirsin.",
+    "startCall": "Konuşma Başlat 🎙️",
+    "inviteSent": "Davet gönderildi, yanıt bekleniyor...",
+    "inviteDeclined": "Davet kabul edilmedi veya süresi doldu.",
+    "userUnavailable": "Kullanıcı şu anda müsait değil.",
+    "sharedCount": "{{count}} ortak ilgi"
+  },
+  "directInvite": {
+    "title": "Konuşma Daveti",
+    "subtitle": "{{name}} seninle hemen konuşmak istiyor",
+    "sharedLabel": "Ortak İlgi Alanları",
+    "accept": "Kabul Et 🎙️",
+    "decline": "Reddet"
+  },
+  "incomingMatch": {
+    "title": "Eşleşme Bulundu!",
+    "subtitle": "{{name}} seninle konuşmak istiyor",
+    "accept": "Cevapla",
+    "decline": "Reddet",
+    "waitingTitle": "{{name}} bekleniyor...",
+    "waitingSubtitle": "Telefonu çalıyor, cevaplaması bekleniyor"
+  },
+  "room": {
+    "turn": "TUR {{current}} / {{total}}",
+    "leave": "Ayrıl",
+    "matchedWith": "Eşleştiğin Kişi",
+    "secondsShort": "sn",
+    "listeningToYou": "Seni dinliyor",
+    "speakingNow": "Şu an konuşuyor",
+    "yourTurn": "KONUŞMA SIRASI SENDE",
+    "liveMic": "CANLI MİKROFON",
+    "listenerMode": "DİNLEME MODU — MİKROFON KAPALI",
+    "icebreakerTitle": "Konu Önerisi",
+    "icebreakerNext": "Değiştir",
+    "passTurn": "Sırayı Devret",
+    "opponentTurn": "{{name}}'in Sırası",
+    "listenerGuidance": "Sözünü kesmeden dinle. {{name}} sırayı devrettiğinde mikrofonun otomatik açılacak.",
+    "listeningTo": "{{name}} dinleniyor...",
+    "reactionSent": "Gönderildi: {{emoji}}"
+  },
+  "voting": {
+    "title": "Sohbete devam etmek ister misin?",
+    "subtitle": "Karşılıklı onay verirseniz {{opponent}} ile yazılı sohbet açılacak.",
+    "waiting": "Kararın alındı, karşı taraf bekleniyor...",
+    "yes": "Evet, Devam Et ❤️",
+    "no": "Hayır, Bitir 👋"
+  },
+  "chat": {
+    "celebrate": "Eşleşme Tamamlandı! 🎉",
+    "endChat": "Sohbeti Sonlandır",
+    "empty": "Harika bir sesli sohbetti! İlk mesajı göndererek devam et.",
+    "inputPlaceholder": "Mesaj yaz...",
+    "me": "Ben"
+  },
+  "errors": {
+    "audioConnectionWithReason": "Ses bağlantısı hatası: {{message}}",
+    "audioConnectionFailed": "Ses bağlantısı başlatılamadı.",
+    "serverConnectionFailed": "Sunucuya bağlanılamadı ({{url}}): {{error}}",
+    "enterNickname": "Lütfen bir takma ad gir.",
+    "joinQueueFailed": "Sıraya katılınamadı."
+  },
+  "sessionEnd": {
+    "completed": "Süre doldu, sohbet tamamlandı!",
+    "declined": "Eşleşme gerçekleşmedi.",
+    "voteTimeout": "Karar süresi doldu.",
+    "opponentLeft": "Karşı taraf görüşmeden ayrıldı.",
+    "left": "Görüşmeden ayrıldın.",
+    "default": "Oturum sonlandı ({{reason}})."
+  },
+  "icebreakers": {
+    "prompts": [
+      "Şu an tek bir şeyi değiştirme şansın olsa neyi değiştirirdin?",
+      "En son ne zaman kahkahalarla güldün?",
+      "Hayatında sana en çok ilham veren film veya kitap hangisi?",
+      "Yarın sabah bambaşka bir şehirde uyanacak olsan neresi olsun isterdin?",
+      "Çocukluğundan en net hatırladığın anı nedir?",
+      "Bir süper gücün olsa hangisini seçerdin ve ilk ne yapardın?",
+      "Son zamanlarda seni en çok heyecanlandıran şey nedir?",
+      "Hiç tanımadığın birine vereceğin en iyi hayat tavsiyesi ne olurdu?",
+      "Müzik zevkini tek bir şarkıyla özetlesen hangisini seçerdin?",
+      "Sence iyi bir sohbeti unutulmaz kılan şey nedir?",
+      "Bir günlüğüne tarihten biriyle yer değiştirebilsen kimi seçerdin?",
+      "Kendi kendine öğrendiğin ve gurur duyduğun bir beceri var mı?",
+      "Hafta sonunu tamamen kendine ayırdığın ideal bir gün nasıl geçer?",
+      "İnsanlarda ilk dikkat ettiğin özellik genellikle nedir?",
+      "Önümüzdeki 1 yıl içinde mutlaka gerçekleştirmek istediğin bir hedefin var mı?"
+    ]
+  },
+  "legal": {
+    "loginNoticePrefix": "Devam ederek aşağıdakileri kabul etmiş olursun:",
+    "terms": "Kullanım Koşulları",
+    "privacy": "Gizlilik Politikası"
+  },
+  "moderation": {
+    "openButton": "Şikayet Et / Engelle",
+    "title": "{{name}} Kullanıcısını Bildir",
+    "subtitle": "Güvenliğin bizim için önemli. Şikayetin destek ekibimize iletilir ve engellediğin kullanıcılarla bir daha asla eşleşmezsin.",
+    "reasons": {
+      "harassment": "Taciz / Zorbalık",
+      "inappropriate": "Uygunsuz Konuşma",
+      "hateSpeech": "Nefret Söylemi",
+      "spam": "Spam / Reklam",
+      "underage": "18 Yaş Altı Şüphesi",
+      "other": "Diğer"
+    },
+    "detailsPlaceholder": "İstersen yaşadığın durumu kısaca açıkla...",
+    "alsoBlock": "Bu kullanıcıyı engelle (bir daha eşleşme)",
+    "submitReport": "Şikayet Et ve Gönder",
+    "blockOnly": "Sadece Engelle",
+    "postMatchPrompt": "Son görüşmen ({{name}}) ile ilgili bir sorun mu yaşadın?",
+    "dismiss": "Kapat",
+    "reportedSuccess": "Şikayetin destek ekibimize iletildi. Teşekkürler.",
+    "blockedSuccess": "Kullanıcı engellendi. Bir daha eşleşmeyeceksiniz.",
+    "errors": {
+      "missingTarget": "Kullanıcı bilgisi bulunamadı."
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "auth": {
+    "subtitle": "Voice-first matching, real connections.",
+    "signInTab": "Sign In",
+    "signUpTab": "Sign Up",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "••••••••",
+    "forgotPassword": "Forgot password?",
+    "signInButton": "Sign In",
+    "signUpButton": "Create Account",
+    "orDivider": "or",
+    "continueWithApple": "Continue with Apple",
+    "continueWithGoogle": "Continue with Google",
+    "signInWithEmail": "Sign in with Email",
+    "resetSent": "Password reset email sent. Check your inbox.",
+    "enterEmailForReset": "Enter your email address first to reset your password.",
+    "missingFields": "Please enter both email and password.",
+    "googleNotConfigured": "Google Sign-In Web Client ID is not configured.",
+    "appleUnavailable": "Apple Sign-In is only available on iOS devices."
+  },
+  "profile": {
+    "setupLabel": "Profile Setup",
+    "stepBadge": "Step 2 / 2",
+    "editingBadge": "Editing",
+    "completeTitle": "Tell us who you'd like to hear",
+    "editTitle": "Edit Your Profile",
+    "subtitle": "Tell us a bit about yourself so we can find the best voice matches for you.",
+    "backToLobby": "Back",
+    "nicknameLabel": "Nickname",
+    "nicknamePlaceholder": "e.g. NightWalker",
+    "birthDateLabel": "Birth Date (DD / MM / YYYY)",
+    "dayPlaceholder": "DD",
+    "monthPlaceholder": "MM",
+    "yearPlaceholder": "YYYY",
+    "agePreview": "Age: {{age}}",
+    "genderLabel": "My Gender",
+    "genderFemale": "Woman",
+    "genderMale": "Man",
+    "genderNonBinary": "Non-binary",
+    "interestedInLabel": "Interested In",
+    "interestedFemale": "Women",
+    "interestedMale": "Men",
+    "interestedEveryone": "Everyone",
+    "ageRangeLabel": "Preferred Age Range",
+    "minAgeLabel": "Min Age",
+    "maxAgeLabel": "Max Age",
+    "bioLabel": "Short Bio (Optional)",
+    "bioPlaceholder": "Say a few words about yourself...",
+    "interestsLabel": "Interests",
+    "matchLanguageLabel": "Match Language Preference",
+    "langTurkish": "Turkish",
+    "langEnglish": "English",
+    "langSpanish": "Spanish",
+    "langAny": "Any",
+    "saveButton": "Save Profile",
+    "saveAndEnter": "Save & Enter Lobby",
+    "deleteAccount": {
+      "sectionTitle": "Danger Zone",
+      "sectionHint": "Deleting your account permanently removes your profile, blocks, and account data.",
+      "button": "Delete Account",
+      "modalTitle": "Are you sure you want to delete your account?",
+      "modalBody": "This action cannot be undone. All of your data will be permanently deleted. Type \"{{keyword}}\" below to confirm:",
+      "confirmKeyword": "DELETE",
+      "confirmButton": "Delete Permanently"
+    },
+    "errors": {
+      "nicknameRequired": "Please enter a nickname.",
+      "invalidBirthDate": "Please enter a valid birth date (DD/MM/YYYY).",
+      "under18": "You must be at least 18 years old to use Hark.",
+      "invalidAgeRange": "Age range must be between 18 and 99 with min <= max."
+    }
+  },
+  "lobby": {
+    "signOut": "Sign Out",
+    "editProfile": "Edit Profile",
+    "serverOnline": "Server Online",
+    "serverOffline": "Server Offline",
+    "tagline": "Listen without interrupting, speak when it's your turn.",
+    "nicknameLabel": "Your Nickname",
+    "nicknamePlaceholder": "e.g. NightWalker",
+    "interestsLabel": "Your Interests",
+    "findMatch": "Find Match",
+    "browseWaiting": "Browse Waiting List",
+    "agesShort": "Ages {{min}}–{{max}}"
+  },
+  "interests": {
+    "Teknoloji": "Technology",
+    "Müzik": "Music",
+    "Felsefe": "Philosophy",
+    "Sinema": "Cinema",
+    "Psikoloji": "Psychology",
+    "Oyun": "Gaming",
+    "Seyahat": "Travel"
+  },
+  "searching": {
+    "title": "Searching for a match...",
+    "subtitle": "Matching you into a quiet 1-on-1 voice room",
+    "interests": "Your interests: {{list}}",
+    "general": "General",
+    "cancel": "Cancel",
+    "backgroundHint": "You can minimize the app — your phone will ring when a match is found.",
+    "tabRandom": "Random Match",
+    "tabWaiting": "Waiting List"
+  },
+  "waitingList": {
+    "emptyTitle": "Nobody is waiting yet",
+    "emptySubtitle": "Compatible people waiting in the pool will appear here in real time. You can also wait on Random Match.",
+    "startCall": "Start Talk 🎙️",
+    "inviteSent": "Invite sent, waiting for response...",
+    "inviteDeclined": "Invite was declined or expired.",
+    "userUnavailable": "User is currently unavailable.",
+    "sharedCount": "{{count}} shared"
+  },
+  "directInvite": {
+    "title": "Voice Chat Invite",
+    "subtitle": "{{name}} wants to talk with you right now",
+    "sharedLabel": "Shared Interests",
+    "accept": "Accept 🎙️",
+    "decline": "Decline"
+  },
+  "incomingMatch": {
+    "title": "Match Found!",
+    "subtitle": "{{name}} wants to talk with you",
+    "accept": "Answer",
+    "decline": "Decline",
+    "waitingTitle": "Waiting for {{name}}...",
+    "waitingSubtitle": "Ringing their phone now, hang tight"
+  },
+  "room": {
+    "turn": "TURN {{current}} / {{total}}",
+    "leave": "Leave",
+    "matchedWith": "Matched With",
+    "secondsShort": "s",
+    "listeningToYou": "Listening to you",
+    "speakingNow": "Speaking now",
+    "yourTurn": "YOUR TURN TO SPEAK",
+    "liveMic": "LIVE MIC",
+    "listenerMode": "LISTENING MODE — MIC MUTED",
+    "icebreakerTitle": "Icebreaker Topic",
+    "icebreakerNext": "Next",
+    "passTurn": "Pass Turn",
+    "opponentTurn": "{{name}}'s Turn",
+    "listenerGuidance": "Listen without interruption. Your microphone unlocks automatically when {{name}} passes the turn.",
+    "listeningTo": "Listening to {{name}}...",
+    "reactionSent": "Sent: {{emoji}}"
+  },
+  "voting": {
+    "title": "Would you like to continue chatting?",
+    "subtitle": "If you both say yes, text chat with {{opponent}} will unlock.",
+    "waiting": "Your choice is in, waiting for the other person...",
+    "yes": "Yes, Continue ❤️",
+    "no": "No, End 👋"
+  },
+  "chat": {
+    "celebrate": "It's a Match! 🎉",
+    "endChat": "End Chat",
+    "empty": "Great voice chat! Send the first message to keep it going.",
+    "inputPlaceholder": "Type a message...",
+    "me": "Me"
+  },
+  "errors": {
+    "audioConnectionWithReason": "Audio connection error: {{message}}",
+    "audioConnectionFailed": "Could not start audio connection.",
+    "serverConnectionFailed": "Could not connect to server ({{url}}): {{error}}",
+    "enterNickname": "Please enter a nickname.",
+    "joinQueueFailed": "Could not join the queue."
+  },
+  "sessionEnd": {
+    "completed": "Time's up, conversation completed!",
+    "declined": "No match was made.",
+    "voteTimeout": "Decision time expired.",
+    "opponentLeft": "The other person left the call.",
+    "left": "You left the call.",
+    "default": "Session ended ({{reason}})."
+  },
+  "icebreakers": {
+    "prompts": [
+      "If you could change just one thing right now, what would it be?",
+      "When was the last time you laughed out loud uncontrollably?",
+      "Which movie or book has inspired you the most in life?",
+      "If you could wake up in a completely different city tomorrow morning, where would it be?",
+      "What is your most vivid memory from childhood?",
+      "If you had one superpower, which would you pick and what would you do first?",
+      "What has excited you the most lately?",
+      "What is the best piece of life advice you would give to a complete stranger?",
+      "If you could sum up your taste in music with one song, which would it be?",
+      "What do you think makes a great conversation unforgettable?",
+      "If you could swap places with anyone from history for a day, who would you choose?",
+      "Is there a skill you taught yourself that you're really proud of?",
+      "What does your ideal weekend day spent completely for yourself look like?",
+      "What is usually the first trait you notice in people?",
+      "Is there a goal you definitely want to achieve within the next year?"
+    ]
+  },
+  "legal": {
+    "loginNoticePrefix": "By continuing, you agree to our:",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy"
+  },
+  "moderation": {
+    "openButton": "Report / Block",
+    "title": "Report {{name}}",
+    "subtitle": "Your safety matters. Reports are sent to our support team, and blocked users will never match with you again.",
+    "reasons": {
+      "harassment": "Harassment",
+      "inappropriate": "Inappropriate Conduct",
+      "hateSpeech": "Hate Speech",
+      "spam": "Spam / Advertising",
+      "underage": "Underage Suspicion",
+      "other": "Other"
+    },
+    "detailsPlaceholder": "Optional details about what happened...",
+    "alsoBlock": "Also block this user (never match again)",
+    "submitReport": "Submit Report",
+    "blockOnly": "Block Only",
+    "postMatchPrompt": "Had an issue with your last call ({{name}})?",
+    "dismiss": "Dismiss",
+    "reportedSuccess": "Your report has been sent to our support team. Thank you.",
+    "blockedSuccess": "User blocked. You will not be matched again.",
+    "errors": {
+      "missingTarget": "Target user information is missing."
+    }
+  }
+}

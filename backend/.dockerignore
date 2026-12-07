@@ -1,0 +1,7 @@
+bin/
+obj/
+.local/
+.nuget/
+appsettings.Development.json
+firebase-service-account.json
+*.p8
